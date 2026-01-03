@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMAZING MARKET STORES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER WITH LOGO -->
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Amazing Market Stores Logo">
+    <h1>AMAZING MARKET STORES</h1>
+  </div>
+  <nav>
+    <a onclick="filterCategory('all')">All</a>
+    <a onclick="filterCategory('grains')">Grains</a>
+    <a onclick="filterCategory('drinks')">Drinks</a>
+    <a onclick="filterCategory('semolina and wheat')">Semolina and wheat</a>
+    <a onclick="filterCategory('snacks')">Snacks</a>
+    <a onclick="filterCategory('canned')">Canned</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Welcome to Amazing Market Stores 🛍️</h2>
+  <p>Open Monday–Saturday: 7am–11pm | Sunday: 4pm–11pm</p>
+</section>
+
+<!-- SEARCH BAR -->
+<section class="search-filter">
+  <input id="searchInput" type="text" placeholder="Search products…" onkeyup="filterProducts()">
+</section>
+
+<!-- PRODUCTS GRID -->
+<section id="products">
+  <div class="product-grid">
+
+    <!-- GRAINS -->
+    <div class="product-card" data-category="grains">
+      <img src="images/rice.jpg" alt="Rice">
+      <h3>Rice</h3>
+      <p class="price">Multiple Sizes</p>
+      <button onclick="openModal('riceModal')">Details</button>
+    </div>
+
+    <div class="product-card" data-category="grains">
+      <img src="images/beans.jpg" alt="Beans">
+      <h3>Beans</h3>
+      <p class="price">Multiple Sizes</p>
+      <button onclick="openModal('beansModal')">Details</button>
+    </div>
+
+    <div class="product-card" data-category="grains">
+      <img src="images/garri.jpg" alt="Garri">
+      <h3>Garri</h3>
+      <p class="price">Multiple Sizes</p>
+      <button onclick="openModal('garriModal')">Details</button>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="product-card" data-category="drinks">
+      <img src="images/pepsi.jpg" alt="Pepsi">
+      <h3>Pepsi</h3>
+      <p class="price">₦Price</p>
+      <button onclick="openModal('pepsiModal')">Details</button>
+    </div>
+
+    <div class="product-card" data-category="drinks">
+      <img src="images/cocacola.jpg" alt="Coca Cola">
+      <h3>Coca Cola</h3>
+      <p class="price">₦Price</p>
+      <button onclick="openModal('cocacolaModal')">Details</button>
+    </div>
+
+    <div class="product-card" data-category="drinks">
+      <img src="images/lacasera.jpg" alt="Lacasera">
+      <h3>Lacasera</h3>
+      <p class="price">₦Price</p>
+      <button onclick="openModal('lacaseraModal')">Details</button>
+    </div>
+
+    <!-- SEMOLINA -->
+    <div class="product-card" data-category="semolina">
+      <img src="images/semolina.jpg" alt="Semolina">
+      <h3>Semolina</h3>
+      <p class="price">Multiple Sizes</p>
+      <button onclick="openModal('semolinaModal')">Details</button>
+    </div>
+
+    <!-- SNACKS -->
+    <div class="product-card" data-category="snacks">
+      <img src="images/snack1.jpg" alt="Snack">
+      <h3>Snack Name</h3>
+      <p class="price">₦Price</p>
+      <button onclick="openModal('snackModal')">Details</button>
+    </div>
+
+    <!-- CANNED FOODS -->
+    <div class="product-card" data-category="canned">
+      <img src="images/canned1.jpg" alt="Canned Food">
+      <h3>Canned Food</h3>
+      <p class="price">₦Price</p>
+      <button onclick="openModal('canned1Modal')">Details</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODALS -->
+
+<!-- RICE -->
+<div id="riceModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('riceModal')">&times;</span>
+    <h2>Rice Sizes</h2>
+    <p>Derica — ₦Price</p>
+    <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Rice%20Derica">Order Derica</a>
+    <p>Half Derica — ₦Price</p>
+    <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Rice%20Half%20Derica">Order Half</a>
+    <p>Paint — ₦Price</p>
+    <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Rice%20Paint">Order Paint</a>
+  </div>
+</div>
+
+<!-- BEANS -->
+<div id="beansModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('beansModal')">&times;</span>
+    <h2>Beans Sizes</h2>
+    <p>Small — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Beans%20Small">Order</a></p>
+    <p>Medium — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Beans%20Medium">Order</a></p>
+    <p>Large — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Beans%20Large">Order</a></p>
+  </div>
+</div>
+
+<!-- GARRI -->
+<div id="garriModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('garriModal')">&times;</span>
+    <h2>Garri Sizes</h2>
+    <p>Small — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Garri%20Small">Order</a></p>
+    <p>Medium — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Garri%20Medium">Order</a></p>
+    <p>Large — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Garri%20Large">Order</a></p>
+  </div>
+</div>
+
+<!-- SEMOLINA -->
+<div id="semolinaModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('semolinaModal')">&times;</span>
+    <h2>Semolina Sizes</h2>
+    <p>500g — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Semolina%20500g">Order</a></p>
+    <p>1kg — ₦Price <a class="btn" href="https://wa.me/23480XXXXXXXX?text=Order%20Semolina%201kg">Order</a></p>
+  </div>
+</div>
+
+<!-- ADD OTHER MODALS SIMILARLY -->
+
+<script src="script.js"></script>
+</body>
+</html>
